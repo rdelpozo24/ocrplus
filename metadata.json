@@ -1,0 +1,5 @@
+{
+  "name": "DocuClasificador AI",
+  "description": "Intelligent PDF classifier and renamer using Gemini AI. Upload legal or administrative documents to automatically categorize them and extract reference numbers.",
+  "requestFramePermissions": []
+}
